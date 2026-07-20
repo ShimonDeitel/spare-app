@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spare - Item Locator</title>
+<style>
+  :root {
+    --linen: #f5f0e6;
+    --ink: #212929;
+    --teal: #1c4d4f;
+    --tealDeep: #12332e;
+    --sand: #d1a873;
+    --clay: #c76b52;
+    --mist: #d6e3e1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--linen);
+    color: var(--ink);
+  }
+  header {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 64px 24px 24px;
+    text-align: center;
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    margin: 0 0 12px;
+    color: var(--tealDeep);
+  }
+  .tagline {
+    font-size: 1.2rem;
+    color: rgba(33,41,41,0.75);
+    max-width: 560px;
+    margin: 0 auto 40px;
+  }
+  .grid-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    max-width: 340px;
+    margin: 0 auto 48px;
+  }
+  .zone-tile {
+    aspect-ratio: 1;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.82rem;
+    text-align: center;
+    padding: 10px;
+  }
+  .zone-tile.pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+  section {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 40px 0;
+  }
+  .feature {
+    background: var(--mist);
+    border-radius: 18px;
+    padding: 20px;
+  }
+  .feature h3 { margin-top: 0; color: var(--clay); }
+  .cta {
+    text-align: center;
+    padding: 48px 24px 80px;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--clay);
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 0.85rem;
+    color: rgba(33,41,41,0.6);
+  }
+  footer a { color: var(--teal); }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Spare - Item Locator</h1>
+    <p class="tagline">Where did you put the spare key? The extra charger? That remote? Log which zone in your home each small item lives in, so you always know where to look.</p>
+    <div class="grid-demo">
+      <div class="zone-tile pulse" style="background: var(--teal);">Kitchen drawer</div>
+      <div class="zone-tile" style="background: var(--clay);">Hallway closet</div>
+      <div class="zone-tile" style="background: #4c6f6d;">Garage shelf</div>
+      <div class="zone-tile" style="background: var(--sand); color: var(--tealDeep);">Bedroom desk</div>
+      <div class="zone-tile" style="background: #7c5a4e;">Junk drawer</div>
+      <div class="zone-tile" style="background: #33564f;">Car glovebox</div>
+    </div>
+  </header>
+
+  <section>
+    <div class="features">
+      <div class="feature">
+        <h3>No hardware, no Bluetooth</h3>
+        <p>Nothing to buy, charge, or lose. Spare is a manual location log — you tell it where each item lives, in seconds.</p>
+      </div>
+      <div class="feature">
+        <h3>Your own zones</h3>
+        <p>Name zones the way your home actually works — Kitchen drawer, Hallway closet, Garage shelf — and pick from a simple grid every time you log an item.</p>
+      </div>
+      <div class="feature">
+        <h3>Never forget to check</h3>
+        <p>Spare flags anything you haven't confirmed in a while, so nothing quietly gets lost in a drawer you forgot about.</p>
+      </div>
+      <div class="feature">
+        <h3>Spare Pro</h3>
+        <p>Unlimited tracked items, full location history per item, and a "recently moved" smart sort that surfaces what's most likely to have wandered.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <a class="badge" href="https://apps.apple.com">Coming soon to the App Store</a>
+  </div>
+
+  <footer>
+    <p><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Use</a></p>
+    <p>&copy; 2026 Spare</p>
+  </footer>
+</body>
+</html>

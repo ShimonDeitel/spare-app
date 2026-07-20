@@ -1,0 +1,21 @@
+Spare answers the question you ask every single week: "where did I put the spare key / the extra charger / that remote?"
+
+There's no Bluetooth tag to lose, charge, or forget to buy. Instead, Spare gives you a simple grid of the zones in your own home or car — Kitchen drawer, Hallway closet, Garage shelf, whatever you name them — and lets you log which zone each small item currently lives in, with a timestamp and an optional note.
+
+Log a spare key, a USB-C charger, an HDMI cable, a TV remote, a power adapter, a bike lock key — anything small enough to wander off and important enough to want to find fast. When you move something, log its new zone in two taps. When you can't remember, open the app and check.
+
+Spare also keeps a quiet eye on how long it's been since you last confirmed each item's location, and flags anything you haven't checked in a while so nothing gets permanently lost in a drawer you forgot about.
+
+FREE
+- Track up to 5 items
+- Unlimited zones
+- Current location and last-confirmed date for every item
+
+SPARE PRO (monthly subscription)
+- Unlimited tracked items
+- Full location history for every item — see every zone it's ever lived in
+- "Recently moved" smart sort, so the items most likely to have wandered rise to the top
+
+Spare works completely offline. Every zone, item, and location entry you create stays stored only on your device — nothing is uploaded, no account required, no tracking.
+
+Subscriptions are billed monthly to your Apple ID and renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel anytime in your Apple ID account settings.
