@@ -25,12 +25,6 @@ struct ItemListView: View {
                 emptyState
             } else {
                 List {
-                    if AdsManager.adsEnabled(isPro: entitlements.isPro) {
-                        HouseBannerView()
-                            .listRowInsets(EdgeInsets())
-                            .listRowBackground(SPColor.linen)
-                            .listRowSeparator(.hidden)
-                    }
 
                     if entitlements.isPro {
                         Toggle(isOn: $smartSort) {

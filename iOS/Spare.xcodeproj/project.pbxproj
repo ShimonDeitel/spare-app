@@ -26,7 +26,6 @@
 		936BC72C3A60C9C2BB6A599F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA14D77FEC55E4263DF98451 /* Models.swift */; };
 		BBEED8DC12E5EDE4539F4067 /* SpareApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D864F3939DB09384A8930714 /* SpareApp.swift */; };
 		CF00998D48B2C7E9A0C50174 /* AddZoneSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5D7BF796BA428355279B91 /* AddZoneSheet.swift */; };
-		D79E264A436F55734205FF87 /* AdsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BEFF9AF793D3C05BA05870C /* AdsManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -47,7 +46,6 @@
 		4384C225BFEA2559E07822DE /* SpareLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpareLogicTests.swift; sourceTree = "<group>"; };
 		4EC070F5EBDE06D8943D2957 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		6110B15C82E9A45482672BA1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		6BEFF9AF793D3C05BA05870C /* AdsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManager.swift; sourceTree = "<group>"; };
 		6D794F144EDF04C69D01D538 /* MoreApps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreApps.swift; sourceTree = "<group>"; };
 		6E5D7BF796BA428355279B91 /* AddZoneSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddZoneSheet.swift; sourceTree = "<group>"; };
 		80DA9D24565E4C06CF7911B9 /* ZonePickerGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZonePickerGrid.swift; sourceTree = "<group>"; };
@@ -70,7 +68,6 @@
 		33B5BBAC4C4F0B6880EBCE34 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				6BEFF9AF793D3C05BA05870C /* AdsManager.swift */,
 				9B24A6AA58F4EB2E662F0660 /* EntitlementsStore.swift */,
 				6D794F144EDF04C69D01D538 /* MoreApps.swift */,
 				F2247A5EFA6A3FE0DAC668F2 /* SpareStore.swift */,
@@ -233,7 +230,6 @@
 			files = (
 				34438C2F302277ECF2261FE3 /* AddItemSheet.swift in Sources */,
 				CF00998D48B2C7E9A0C50174 /* AddZoneSheet.swift in Sources */,
-				D79E264A436F55734205FF87 /* AdsManager.swift in Sources */,
 				830C2B9845B2E72A0F8D4FAB /* Design.swift in Sources */,
 				34C5857096CC287302317DE6 /* EntitlementsStore.swift in Sources */,
 				5043F4CC5F9BD144F4FA53C1 /* ItemDetailView.swift in Sources */,
